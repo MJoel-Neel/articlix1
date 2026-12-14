@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@plugin 'daisyui' {
+  themes: light --default, dark --prefersdark;
+}
+
+/* Palette sobre : gris neutres + accent bleu-gris désaturé */
+:root {
+  --color-accent: #475569;
+}
